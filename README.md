@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌊 🚢 🔎 📚 🧰 🥭 🐬 Legal Search Index
+## 🌊 Legal Search Index
 
-**About:** Validated legal matter and document search with a persistent inverted index and BM25 ranking.
+**About 🚢:** Validated legal matter and document search with a 🔎 persistent inverted index and BM25 ranking. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-legal-search-index/](https://simoouahbighalinoa.github.io/eco-legal-search-index/)
+📚 **Website:** [https://simoouahbighalinoa.github.io/eco-legal-search-index/](https://simoouahbighalinoa.github.io/eco-legal-search-index/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥭
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐬 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
